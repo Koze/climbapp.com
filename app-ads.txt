@@ -1,2 +1,3 @@
 google.com, pub-7196726056587056, DIRECT, f08c47fec0942fa0
 fivecdm.com,260229,DIRECT
+pangleglobal.com, 5034125, DIRECT
